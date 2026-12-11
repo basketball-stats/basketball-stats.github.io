@@ -1,6 +1,8 @@
 # NBA Shot Charts
 
-A GitHub Pages landing page for [basketball-stats/py_nba_shot_charts](https://github.com/basketball-stats/py_nba_shot_charts). The site displays the project's published example charts and provides browser controls for every parameter defined in its notebook:
+A GitHub Pages project directory for basketball-stats projects. It currently links to the NBA Shot Charts project at [`/nba-shot-charts/shot-chart-explorer.html`](./nba-shot-charts/shot-chart-explorer.html).
+
+The NBA Shot Charts page is for [basketball-stats/py_nba_shot_charts](https://github.com/basketball-stats/py_nba_shot_charts). The page displays the project's published example charts and provides browser controls for every parameter defined in its notebook:
 
 - `YEAR` (blank means the notebook's current-season default)
 - `TEAM1` and `TEAM2`
@@ -17,4 +19,4 @@ GitHub Pages serves static files; it cannot execute the Python `nba_api` code or
 
 ## Publish
 
-The repository is `basketball-stats/basketball-stats.github.io`, so GitHub Pages serves the root `index.html` at `https://basketball-stats.github.io/`. In repository settings, ensure Pages is configured to deploy from the `main` branch and `/ (root)`.
+The repository is `basketball-stats/basketball-stats.github.io`. GitHub Pages serves the project directory at `https://basketball-stats.github.io/`, with NBA Shot Charts at `https://basketball-stats.github.io/nba-shot-charts/shot-chart-explorer.html`. In repository settings, ensure Pages is configured to deploy from the `main` branch and `/ (root)`.
